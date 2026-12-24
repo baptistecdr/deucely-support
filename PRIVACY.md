@@ -9,14 +9,15 @@ information when you use it.
 
 - The developer doesn't receive any of your data: the App has no account and no server of its own
 - Your data stays on your devices, in Apple Health and in your own iCloud account
+- The App doesn't store your heart rate and calories in iCloud
 - The App has no ads, no analytics and no tracking
 
 ## Information the App uses
 
 - **Sessions:** date, duration, score, points, court surface, and your notes
-- **Health:** with your permission, the App reads your heart rate and active energy during sessions, and saves
-  your tennis sessions as workouts in Apple Health. It also asks for access to your activity rings, but doesn't use them. The heart rate and calories of a session are also kept with the session
-  in the App
+- **Health:** with your permission, the App reads your heart rate and active energy during sessions, and saves your
+  tennis sessions as workouts in Apple Health. The iPhone also keeps the heart rate and calories of each session it
+  receives from the Apple Watch, to show them with the session
 - **Motion:** the App uses the motion sensors of the Apple Watch to count your swings. It keeps the time, speed and
   acceleration of each swing, not the full sensor recording
 - **Players:** the names, playing hand and notes you enter about the people you play with or against
@@ -38,10 +39,12 @@ Health information is never used for advertising or marketing, and is never sold
 
 Your data is stored on your iPhone and Apple Watch, which exchange it directly using Apple's technology.
 
-If you use iCloud, your sessions, including their heart rate and calories, your players and your photos are also stored
-in the private database of your iCloud account, to sync them between your devices. The developer can't access it. You
-can turn this off in the iCloud settings of your iPhone. Apple's handling of this data is described in
-[Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+If you use iCloud, your sessions, players and photos are also stored in the private database of your iCloud account, to
+sync them between your devices. The developer can't access it. You can turn this off in the iCloud settings of your
+iPhone. Apple's handling of this data is described in [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+The App doesn't store your heart rate and calories in iCloud. They stay on the iPhone that received the session: they
+don't appear on your other devices, and aren't part of the backups of your iPhone.
 
 ## Sharing
 
@@ -57,7 +60,8 @@ repository. Don't include health data or other people's names.
 
 Your data is kept until you delete it:
 
-- Delete a session, a player or a photo in the App: it is also deleted from iCloud
+- Delete a session, a player or a photo in the App: it is also deleted from iCloud. The heart rate and calories of a
+  session are deleted from the iPhone where you delete it
 - Delete the App: the data on the device is deleted, but the data in iCloud stays. Delete it in the iCloud storage
   settings of your iPhone
 - Workouts saved in Apple Health stay there when you delete a session or the App. Delete them in the Health or Fitness
