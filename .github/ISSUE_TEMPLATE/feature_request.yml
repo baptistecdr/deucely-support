@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest a new feature or improvement for Deucely
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! Please describe it below, in English or in French.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What are you trying to do that Deucely doesn't currently support well?
+      placeholder: |
+        e.g. I can't see how my first serve changes from one month to the next.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would you like Deucely to do?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where would you use it?
+      options:
+        - iPhone
+        - Apple Watch
+        - Both
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds you're currently using, or other approaches you considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Screenshots, sketches, similar features in other apps, etc.
+    validations:
+      required: false

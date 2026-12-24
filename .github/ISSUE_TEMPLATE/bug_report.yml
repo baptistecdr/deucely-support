@@ -1,0 +1,86 @@
+name: Bug report
+description: Report a problem with Deucely
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out the sections below, in English or in French, so it can be reproduced and fixed.
+
+        Hide names, health data and anything else you want to keep private in your text and screenshots.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: |
+        e.g. The match I ended on my Apple Watch doesn't appear on my iPhone.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: What you did before the bug appeared. For a scoring bug, give the match format and the score.
+      placeholder: |
+        1. Start a doubles match
+        2. Score points until 6-6
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where does it happen?
+      options:
+        - iPhone
+        - Apple Watch
+        - Both, or sync between them
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Deucely version
+      description: Found on the iPhone in Settings > General > iPhone Storage > Deucely.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: iphone
+    attributes:
+      label: iPhone model and iOS version
+      description: Found in Settings > General > About.
+      placeholder: iPhone 15 Pro, iOS 27.2
+    validations:
+      required: true
+
+  - type: input
+    id: watch
+    attributes:
+      label: Apple Watch model and watchOS version
+      description: Found on the Apple Watch in Settings > General > About.
+      placeholder: Apple Watch Series 10, watchOS 27.2
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Anything else that might help (screenshots, when it started happening, etc.)
+    validations:
+      required: false
