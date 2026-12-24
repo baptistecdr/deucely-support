@@ -54,7 +54,7 @@ body:
     id: app-version
     attributes:
       label: Deucely version
-      description: Found on the iPhone in Settings > General > iPhone Storage > Deucely.
+      description: Found at the bottom of the settings of Deucely, on the iPhone.
       placeholder: 1.0.0
     validations:
       required: true

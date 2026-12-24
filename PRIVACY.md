@@ -50,6 +50,9 @@ don't appear on your other devices, and aren't part of the backups of your iPhon
 
 The App only shares a match or a photo when you choose to, with the app or person you select.
 
+You can also export your sessions and players to a file from the settings of the App. This file includes your heart rate,
+calories, players and notes: you choose where it goes, and the App no longer controls that copy.
+
 If you chose to share analytics with app developers in the settings of your device, Apple may send the developer crash
 reports and usage statistics about the App. They don't identify you.
 
