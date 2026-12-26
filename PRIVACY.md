@@ -1,5 +1,7 @@
 # Privacy Policy
 
+**English** · [Français](PRIVACY.fr.md)
+
 **Effective Date:** 2026-12-24
 
 This Privacy Policy describes how **Deucely** ("the App"), for iPhone and Apple Watch, uses, stores and shares

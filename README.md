@@ -43,4 +43,4 @@ private in your screenshots.
 
 ## Privacy
 
-Read the [privacy policy](PRIVACY.md) of Deucely.
+Read the [privacy policy](PRIVACY.md) of Deucely, also available [in French](PRIVACY.fr.md).
