@@ -2,7 +2,7 @@
 
 [English](PRIVACY.md) · **Français**
 
-**Date d'entrée en vigueur :** 24 décembre 2026
+**Date d'entrée en vigueur :** 30 décembre 2026
 
 Cette politique de confidentialité décrit comment **Deucely** (« l'App »), pour iPhone et Apple Watch, utilise, conserve
 et partage des informations lorsque vous l'utilisez.
@@ -23,6 +23,8 @@ et partage des informations lorsque vous l'utilisez.
 - **Mouvements :** l'App utilise les capteurs de mouvement de l'Apple Watch pour compter vos coups. Elle garde
   l'heure, la vitesse et l'accélération de chaque coup, pas l'enregistrement complet des capteurs
 - **Joueurs :** les noms, la main de jeu et les notes que vous saisissez sur les personnes avec ou contre qui vous jouez
+- **Balles et raquettes :** ce que vous saisissez à leur sujet, comme les noms, dates, notes, cordages et tensions. L'App
+  calcule votre temps de jeu avec elles à partir de vos séances
 - **Photos et vidéos :** uniquement celles que vous choisissez. L'App garde une copie réduite de la photo, sans sa
   position. Les vidéos restent dans votre photothèque : l'App garde un lien vers la vidéo et une image de celle-ci
 - **Réglages :** vos préférences, comme le format de match
@@ -43,10 +45,10 @@ transmises à des tiers.
 Vos données sont stockées sur votre iPhone et votre Apple Watch, qui les échangent directement grâce à la technologie
 d'Apple.
 
-Si vous utilisez iCloud, vos séances, joueurs et photos sont aussi stockés dans la base de données privée de votre compte
-iCloud, pour les synchroniser entre vos appareils. Le développeur ne peut pas y accéder. Vous pouvez désactiver cette
-synchronisation dans les réglages iCloud de votre iPhone. Le traitement de ces données par Apple est décrit dans
-l'[engagement de confidentialité d'Apple](https://www.apple.com/legal/privacy/).
+Si vous utilisez iCloud, vos séances, joueurs, balles, raquettes et photos sont aussi stockés dans la base de données
+privée de votre compte iCloud, pour les synchroniser entre vos appareils. Le développeur ne peut pas y accéder. Vous
+pouvez désactiver cette synchronisation dans les réglages iCloud de votre iPhone. Le traitement de ces données par Apple
+est décrit dans l'[engagement de confidentialité d'Apple](https://www.apple.com/legal/privacy/).
 
 L'App ne stocke pas votre fréquence cardiaque et vos calories dans iCloud. Elles restent sur l'iPhone qui a reçu la
 séance : elles n'apparaissent pas sur vos autres appareils et ne font pas partie des sauvegardes de votre iPhone.
@@ -55,9 +57,9 @@ séance : elles n'apparaissent pas sur vos autres appareils et ne font pas parti
 
 L'App ne partage un match ou une photo que lorsque vous le choisissez, avec l'app ou la personne que vous sélectionnez.
 
-Vous pouvez aussi exporter vos séances et vos joueurs dans un fichier depuis les réglages de l'App. Ce fichier contient
-votre fréquence cardiaque, vos calories, vos joueurs et vos notes : vous choisissez où il est envoyé, et l'App ne contrôle
-plus cette copie.
+Vous pouvez aussi exporter vos séances dans un fichier depuis les réglages de l'App. Ce fichier contient votre fréquence
+cardiaque, vos calories, vos joueurs, vos balles, vos raquettes et vos notes : vous choisissez où il est envoyé, et l'App
+ne contrôle plus cette copie.
 
 Si vous avez choisi de partager les données d'analyse avec les développeurs d'apps dans les réglages de votre appareil,
 Apple peut envoyer au développeur des rapports de plantage et des statistiques d'utilisation de l'App. Ils ne vous
@@ -70,8 +72,9 @@ personnes qui ont accès au dépôt. N'y mettez pas de données de santé ni le 
 
 Vos données sont conservées jusqu'à ce que vous les supprimiez :
 
-- Supprimez une séance, un joueur ou une photo dans l'App : l'élément est aussi supprimé d'iCloud. La fréquence cardiaque
-  et les calories d'une séance sont supprimées de l'iPhone sur lequel vous la supprimez
+- Supprimez une séance, un joueur, une boîte de balles, une raquette ou une photo dans l'App : l'élément est aussi
+  supprimé d'iCloud. La fréquence cardiaque et les calories d'une séance sont supprimées de l'iPhone sur lequel vous la
+  supprimez
 - Supprimez l'App : les données de l'appareil sont supprimées, mais celles d'iCloud restent. Supprimez-les dans les
   réglages de stockage iCloud de votre iPhone
 - Les entraînements enregistrés dans Apple Santé y restent lorsque vous supprimez une séance ou l'App. Supprimez-les dans

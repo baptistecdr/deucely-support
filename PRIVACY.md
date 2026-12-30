@@ -2,7 +2,7 @@
 
 **English** · [Français](PRIVACY.fr.md)
 
-**Effective Date:** 2026-12-24
+**Effective Date:** 2026-12-30
 
 This Privacy Policy describes how **Deucely** ("the App"), for iPhone and Apple Watch, uses, stores and shares
 information when you use it.
@@ -23,6 +23,8 @@ information when you use it.
 - **Motion:** the App uses the motion sensors of the Apple Watch to count your swings. It keeps the time, speed and
   acceleration of each swing, not the full sensor recording
 - **Players:** the names, playing hand and notes you enter about the people you play with or against
+- **Balls and rackets:** what you enter about them, such as names, dates, ratings, strings, tension and notes. The App
+  works out your playing time with them from your sessions
 - **Photos and videos:** only those you choose. The App keeps a reduced copy of a photo, without its location. Videos
   stay in your photo library: the App keeps a link to the video and a picture of it
 - **Settings:** your preferences, such as the match format
@@ -41,9 +43,10 @@ Health information is never used for advertising or marketing, and is never sold
 
 Your data is stored on your iPhone and Apple Watch, which exchange it directly using Apple's technology.
 
-If you use iCloud, your sessions, players and photos are also stored in the private database of your iCloud account, to
-sync them between your devices. The developer can't access it. You can turn this off in the iCloud settings of your
-iPhone. Apple's handling of this data is described in [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+If you use iCloud, your sessions, players, balls, rackets and photos are also stored in the private database of your
+iCloud account, to sync them between your devices. The developer can't access it. You can turn this off in the iCloud
+settings of your iPhone. Apple's handling of this data is described in
+[Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 The App doesn't store your heart rate and calories in iCloud. They stay on the iPhone that received the session: they
 don't appear on your other devices, and aren't part of the backups of your iPhone.
@@ -52,8 +55,8 @@ don't appear on your other devices, and aren't part of the backups of your iPhon
 
 The App only shares a match or a photo when you choose to, with the app or person you select.
 
-You can also export your sessions and players to a file from the settings of the App. This file includes your heart rate,
-calories, players and notes: you choose where it goes, and the App no longer controls that copy.
+You can also export your sessions to a file from the settings of the App. This file includes your heart rate, calories,
+players, balls, rackets and notes: you choose where it goes, and the App no longer controls that copy.
 
 If you chose to share analytics with app developers in the settings of your device, Apple may send the developer crash
 reports and usage statistics about the App. They don't identify you.
@@ -65,8 +68,8 @@ repository. Don't include health data or other people's names.
 
 Your data is kept until you delete it:
 
-- Delete a session, a player or a photo in the App: it is also deleted from iCloud. The heart rate and calories of a
-  session are deleted from the iPhone where you delete it
+- Delete a session, a player, a can of balls, a racket or a photo in the App: it is also deleted from iCloud. The heart
+  rate and calories of a session are deleted from the iPhone where you delete it
 - Delete the App: the data on the device is deleted, but the data in iCloud stays. Delete it in the iCloud storage
   settings of your iPhone
 - Workouts saved in Apple Health stay there when you delete a session or the App. Delete them in the Health or Fitness
