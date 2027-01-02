@@ -2,7 +2,7 @@
 
 [English](PRIVACY.md) · **Français**
 
-**Date d'entrée en vigueur :** 30 décembre 2026
+**Date d'entrée en vigueur :** 2 janvier 2027
 
 Cette politique de confidentialité décrit comment **Deucely** (« l'App »), pour iPhone et Apple Watch, utilise, conserve
 et partage des informations lorsque vous l'utilisez.
@@ -23,6 +23,8 @@ et partage des informations lorsque vous l'utilisez.
 - **Mouvements :** l'App utilise les capteurs de mouvement de l'Apple Watch pour compter vos coups. Elle garde
   l'heure, la vitesse et l'accélération de chaque coup, pas l'enregistrement complet des capteurs
 - **Joueurs :** les noms, la main de jeu et les notes que vous saisissez sur les personnes avec ou contre qui vous jouez
+- **Matchs que vous arbitrez :** le score et les noms que vous saisissez ou choisissez pour les joueurs. Un nom saisi est
+  gardé uniquement avec le match : il n'est pas ajouté à vos joueurs
 - **Balles et raquettes :** ce que vous saisissez à leur sujet, comme les noms, dates, notes, cordages et tensions. L'App
   calcule votre temps de jeu avec elles à partir de vos séances
 - **Photos et vidéos :** uniquement celles que vous choisissez. L'App garde une copie réduite de la photo, sans sa

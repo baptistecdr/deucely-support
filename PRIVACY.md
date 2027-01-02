@@ -2,7 +2,7 @@
 
 **English** · [Français](PRIVACY.fr.md)
 
-**Effective Date:** 2026-12-30
+**Effective Date:** 2027-01-02
 
 This Privacy Policy describes how **Deucely** ("the App"), for iPhone and Apple Watch, uses, stores and shares
 information when you use it.
@@ -23,6 +23,8 @@ information when you use it.
 - **Motion:** the App uses the motion sensors of the Apple Watch to count your swings. It keeps the time, speed and
   acceleration of each swing, not the full sensor recording
 - **Players:** the names, playing hand and notes you enter about the people you play with or against
+- **Matches you umpire:** the score, and the names you type or choose for the players. A name you type is kept with the
+  match only: it isn't added to your players
 - **Balls and rackets:** what you enter about them, such as names, dates, ratings, strings, tension and notes. The App
   works out your playing time with them from your sessions
 - **Photos and videos:** only those you choose. The App keeps a reduced copy of a photo, without its location. Videos
